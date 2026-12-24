@@ -1,5 +1,7 @@
 # CS 1.6 Gag System – AMXX Plugin with MySQL
 
+**English** | [Български](README.bg.md)
+
 Gag players in **chat, voice or both** on your Counter-Strike 1.6 server. Gags are stored in MySQL and matched by SteamID and IP, so reconnecting or changing name doesn't help.
 
 **Free, with the source code (`.sma`) included.**
